@@ -1,0 +1,42 @@
+{
+  "site_name": "منصة الرياضيات الرقمية الذكية",
+  "author": "أ/ فاطمة هزازي",
+  "repo_proposal": "Fatimah-Math-Hub",
+  "published": false,
+  "independent_from_compass": true,
+  "catalog_entries": 150,
+  "minecraft_worlds": 2,
+  "nafis_resources": 8,
+  "sections": {
+    "games": 101,
+    "files": 26,
+    "quizzes": 12,
+    "stories": 11
+  },
+  "minecraft": [
+    {
+      "id": "minecraft-garden",
+      "title": "حديقة الضرب في ماينكرافت التعليمية",
+      "href": "worlds/Multiplication-Garden.mcworld",
+      "size_kb": 2468
+    },
+    {
+      "id": "minecraft-duroob",
+      "title": "دروب الوطن في ماينكرافت التعليمية",
+      "href": "worlds/Duroob-Al-Watan.mcworld",
+      "size_kb": 806
+    }
+  ],
+  "nafis_groups": {
+    "games": 2,
+    "models": 2,
+    "tools": 2,
+    "videos": 2
+  },
+  "public_url": null,
+  "has_student_records": false,
+  "status": "draft-site-ready-for-independent-repository",
+  "new_items_added": 24,
+  "preexisting_links_not_readded": 7,
+  "new_items_verification": "Verified public GitHub repositories and their page titles, full classroom functionality validation pending"
+}

@@ -1,0 +1,258 @@
+{
+  "review_date": "2026-11-25",
+  "total_links_submitted_distinct": 32,
+  "already_catalogued": 7,
+  "added_new": 24,
+  "excluded_near_duplicate": {
+    "slug": "The-square1",
+    "reason": "Same title and same basic function as The-square; alternate variant retained for future review"
+  },
+  "excluded_malformed": {
+    "value": "https://123456789fh.github.io/The-Balance-Game/https://123456789fh.github.io/Division-by-2/",
+    "reason": "Two earlier catalog links pasted together; not a valid resource URL"
+  },
+  "added": [
+    {
+      "title": "مختبر الأعداد",
+      "slug": "Numbers-Laboratory",
+      "topic": "numbers",
+      "subtopic": "الأعداد",
+      "format": "مختبر تفاعلي",
+      "level": null,
+      "repository_page_title": "مختبر الأعداد | ملتقى التعليم التفاعلي",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "مغامرة الاحتمال التفاعلية",
+      "slug": "Probability",
+      "topic": "data",
+      "subtopic": "الاحتمال",
+      "format": "مغامرة تفاعلية",
+      "level": null,
+      "repository_page_title": "مغامرة الاحتمال التفاعلية",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "أكمل الرسم بالتماثل",
+      "slug": "Symmetry-",
+      "topic": "geometry",
+      "subtopic": "التماثل",
+      "format": "نشاط هندسي",
+      "level": null,
+      "repository_page_title": "أكمل الرسم بالتماثل حول المحور",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "رحلة ممتعة في عالم الأشكال والقياس",
+      "slug": "-----------",
+      "topic": "geometry",
+      "subtopic": "بوابات شاملة",
+      "format": "رحلة تفاعلية",
+      "level": null,
+      "repository_page_title": "رحلة ممتعة في عالم الأشكال والقياس",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "رحلة المحيط والمساحة والحجم",
+      "slug": "1-2--",
+      "topic": "geometry",
+      "subtopic": "بوابات شاملة",
+      "format": "رحلة تفاعلية",
+      "level": null,
+      "repository_page_title": "المحيط والمساحة والحجم | رحلة تفاعلية",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "تطبيق الضرب التفاعلي",
+      "slug": "Multiplication-",
+      "topic": "multiplication",
+      "subtopic": "حقائق الضرب",
+      "format": "تطبيق تفاعلي",
+      "level": null,
+      "repository_page_title": "تطبيق تفاعلي للضرب",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "تطبيق القسمة التفاعلي",
+      "slug": "Division",
+      "topic": "division",
+      "subtopic": "حقائق القسمة",
+      "format": "تطبيق تفاعلي",
+      "level": null,
+      "repository_page_title": "تطبيق تفاعلي للقسمة",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "ساعة العقارب التفاعلية",
+      "slug": "Interactive-watch",
+      "topic": "time",
+      "subtopic": "قراءة الساعة",
+      "format": "ساعة تفاعلية",
+      "level": null,
+      "repository_page_title": "ساعة العقارب التفاعلية",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "تطبيق وحدات الطول المترية",
+      "slug": "Metric-units-of-length",
+      "topic": "measurement",
+      "subtopic": "الطول",
+      "format": "تطبيق تفاعلي",
+      "level": null,
+      "repository_page_title": "صفحة وحدات الطول المترية (العنوان داخل التطبيق)",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "قارئ المسطرة التفاعلي",
+      "slug": "Metric-ruler",
+      "topic": "measurement",
+      "subtopic": "الطول",
+      "format": "أداة تعليمية",
+      "level": null,
+      "repository_page_title": "قارئ المسطرة التفاعلي",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "عالم المكعب للأطفال",
+      "slug": "The-cube",
+      "topic": "geometry",
+      "subtopic": "المجسمات",
+      "format": "نشاط مجسمات",
+      "level": null,
+      "repository_page_title": "عالم المجسمات للأطفال",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "الهرم التفاعلي للأطفال",
+      "slug": "The-pyramid",
+      "topic": "geometry",
+      "subtopic": "المجسمات",
+      "format": "نشاط مجسمات",
+      "level": null,
+      "repository_page_title": "الهرم التفاعلي للأطفال | ملتقى التعليم التفاعلي",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "الأسطوانة التفاعلية للأطفال",
+      "slug": "The-cylinder",
+      "topic": "geometry",
+      "subtopic": "المجسمات",
+      "format": "نشاط مجسمات",
+      "level": null,
+      "repository_page_title": "الأسطوانة التفاعلية للأطفال | ملتقى التعليم التفاعلي",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "بوابة المجسمات التفاعلية",
+      "slug": "Models",
+      "topic": "geometry",
+      "subtopic": "المجسمات",
+      "format": "تطبيق تفاعلي",
+      "level": null,
+      "repository_page_title": "بوابة المجسمات التفاعلية",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "تطبيق حساب المحيط",
+      "slug": "Perimeter-calculation",
+      "topic": "geometry",
+      "subtopic": "المحيط",
+      "format": "أداة قياس",
+      "level": null,
+      "repository_page_title": "تطبيق المحيط | تتبّع الحد الخارجي",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "تطبيق قياس المساحة",
+      "slug": "Area-calculation",
+      "topic": "geometry",
+      "subtopic": "المساحة",
+      "format": "أداة قياس",
+      "level": null,
+      "repository_page_title": "تطبيق المساحة | غطِّ الشكل بالمربعات",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "تطبيق حساب الحجم",
+      "slug": "Calculate-volume",
+      "topic": "measurement",
+      "subtopic": "الحجم",
+      "format": "أداة قياس",
+      "level": null,
+      "repository_page_title": "تطبيق الحجم | ابنِ المكعبات",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "بوابة المحيط والمساحة والحجم",
+      "slug": "Ocean-Gateway-Area-and-Volume",
+      "topic": "geometry",
+      "subtopic": "بوابات شاملة",
+      "format": "تطبيق شامل",
+      "level": null,
+      "repository_page_title": "بوابة المحيط والمساحة والحجم والتمييز",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "حاسبة الكسور المبدعة",
+      "slug": "6",
+      "topic": "fractions",
+      "subtopic": "حساب الكسور",
+      "format": "حاسبة تفاعلية",
+      "level": "إثراء ممتد",
+      "repository_page_title": "حاسبة الكسور المبدعة",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "الصيغة اللفظية للكسور العشرية",
+      "slug": "6-2",
+      "topic": "fractions",
+      "subtopic": "الكسور العشرية",
+      "format": "تطبيق إثرائي",
+      "level": "إثراء متقدم",
+      "repository_page_title": "الصيغة اللفظية للكسور العشرية",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "حاسبة مساحة المثلث",
+      "slug": "The-triangle",
+      "topic": "geometry",
+      "subtopic": "المساحة",
+      "format": "حاسبة هندسية",
+      "level": "إثراء متقدم",
+      "repository_page_title": "حاسبة مساحة المثلث",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "حاسبة مساحة المربع",
+      "slug": "The-square",
+      "topic": "geometry",
+      "subtopic": "المساحة",
+      "format": "حاسبة هندسية",
+      "level": "إثراء ممتد",
+      "repository_page_title": "حاسبة مساحة المربع للأطفال",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "حاسبة مساحات الأشكال",
+      "slug": "Area",
+      "topic": "geometry",
+      "subtopic": "المساحة",
+      "format": "حاسبة هندسية",
+      "level": "إثراء متقدم",
+      "repository_page_title": "حاسبة المساحات للأطفال | (مربع - مستطيل - مثلث - متوازي - دائرة)",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    },
+    {
+      "title": "حاسبة حجم المنشور الرباعي",
+      "slug": "Post-size",
+      "topic": "measurement",
+      "subtopic": "الحجم",
+      "format": "حاسبة هندسية",
+      "level": "إثراء متقدم",
+      "repository_page_title": "حاسبة حجم المنشور الرباعي",
+      "review": "Public GitHub repository/index title checked; interactive correctness and GitHub Pages hosting not fully tested"
+    }
+  ],
+  "next_manual_checks": "Open each live activity on desktop/mobile; solve sample questions and verify controls before labeling fully reviewed for learning assessment",
+  "note": "New resources are part of the independent site, not added to the Compass repository."
+}

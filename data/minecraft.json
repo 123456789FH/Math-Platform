@@ -1,0 +1,43 @@
+[
+  {
+    "id": "minecraft-garden",
+    "title": "حديقة الضرب في ماينكرافت التعليمية",
+    "subtitle": "عالم تفاعلي للرياضيات",
+    "desc": "تحديات المجموعات المتساوية والعد بالقفز والجمع المتكرر والضرب، مع التعلم القائم على الاستكشاف والتطبيق.",
+    "href": "worlds/Multiplication-Garden.mcworld",
+    "cover": "assets/minecraft/garden-G2.jpg",
+    "screens": [
+      "assets/minecraft/garden-G1.jpg",
+      "assets/minecraft/garden-G2.jpg",
+      "assets/minecraft/garden-G3.jpg",
+      "assets/minecraft/garden-G4.jpg"
+    ],
+    "focus": [
+      "المجموعات المتساوية",
+      "التعبير بالضرب",
+      "التحقق والتفسير"
+    ],
+    "size_kb": 2468
+  },
+  {
+    "id": "minecraft-duroob",
+    "title": "دروب الوطن في ماينكرافت التعليمية",
+    "subtitle": "عالم القيم وحل المشكلات",
+    "desc": "تجربة تعلّم تتضمن الحوار وإصلاح الجسر والتعاون والتسامح والتوثيق داخل بيئة سعودية افتراضية، مع مهام وتحديات تفاعلية.",
+    "href": "worlds/Duroob-Al-Watan.mcworld",
+    "cover": "assets/minecraft/duroob-M1_Welcome.jpg",
+    "screens": [
+      "assets/minecraft/duroob-M1_Welcome.jpg",
+      "assets/minecraft/duroob-M2_Neighbourhood.jpg",
+      "assets/minecraft/duroob-M3_Guide.jpg",
+      "assets/minecraft/duroob-M4_Documentation.jpg",
+      "assets/minecraft/duroob-M5_Tolerance.jpg"
+    ],
+    "focus": [
+      "حل المشكلات",
+      "التعاون",
+      "المواطنة والتسامح"
+    ],
+    "size_kb": 806
+  }
+]
