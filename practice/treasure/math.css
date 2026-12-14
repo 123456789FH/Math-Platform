@@ -1,0 +1,53 @@
+/* Reading order matches the printed Arabic worksheet. A complete expression
+   is placed on one line; a multi-digit number never breaks into separate cells. */
+.math.formula-rtl  {
+  display:inline-flex;
+  flex-flow:row nowrap;
+  direction:rtl;
+  unicode-bidi:isolate;
+  align-items:baseline;
+  justify-content:flex-start;
+  vertical-align:baseline;
+  white-space:nowrap;
+  gap:.16em;
+  word-spacing:normal;
+  letter-spacing:normal;
+  text-indent:0;
+}
+.formula-rtl > .math-token  {
+  flex:none;
+  display:inline-block;
+  direction:ltr;
+  unicode-bidi:isolate-override;
+  white-space:nowrap;
+}
+.math-token.math-mirror  {
+  transform:scaleX(-1);
+}
+.formula-rtl > .math-slot  {
+  box-sizing:border-box;
+  width:.77em;
+  height:.77em;
+  border:.075em solid currentColor;
+  border-radius:.1em;
+  font:inherit;
+  overflow:hidden;
+  text-indent:-3em;
+  line-height:.8;
+  align-self:center;
+}
+.journey-value .formula-rtl  {
+  font:inherit;
+  gap:.12em;
+}
+.opt-text,.visual-work,.learn-step  {
+  min-width:0;
+}
+.learn-flow:has(.formula-rtl) {
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));
+}
+@media(max-width:860px) {
+  .answers:has(.wide-equation) {
+    grid-template-columns:minmax(0,1fr);
+  }
+}

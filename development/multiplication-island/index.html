@@ -203,8 +203,8 @@ html,body{min-height:100%;min-height:100dvh}body{padding:8px}button{touch-action
       <img class="mini-character" data-asset="characters" alt="بسمة وراشد">
       <h2 id="name-title">مرحبًا بك يا بطل الضرب! 🌟</h2>
       <p>ابدأ بالضرب في ١، ثم افتح المراحل واحدة بعد أخرى.</p>
-      <label for="player-name-input" class="fine-print" style="display:block">اكتب اسمك لنحفظ رحلتك ونضعه على شهادة الإنجاز.</label>
-      <input type="text" id="player-name-input" class="input-clay" placeholder="اكتب اسمك هنا..." maxlength="24" autocomplete="off" spellcheck="false" aria-describedby="name-error">
+      <label for="player-name-input" class="fine-print" style="display:block">اختر لقبًا مؤقتًا للشهادة. نحفظ تقدّمك باسم «بطل الضرب» دون لقبك.</label>
+      <input type="text" id="player-name-input" class="input-clay" placeholder="اكتب لقبك هنا..." maxlength="24" autocomplete="off" spellcheck="false" aria-describedby="name-error">
       <p id="name-error" class="name-error" aria-live="polite"></p>
       <button type="submit" class="btn-3d btn-green">🗺️ انطلق إلى المراحل</button>
       <button type="button" class="secondary-link" onclick="goHome()">العودة للبداية</button>
@@ -387,7 +387,7 @@ function loadGameState() {
     if (!raw) return;
     const saved = JSON.parse(raw);
     if (!saved || saved.version!==1 || !Array.isArray(saved.levels)) throw new Error('Invalid saved progress');
-    const next = freshState();next.name=cleanName(saved.name);next.muted=saved.muted!==false;
+    const next = freshState();next.name=cleanName(saved.name)?'بطل الضرب':'';next.muted=saved.muted!==false;
     let previousComplete = true;
     for (let i=0;i<TABLE_COUNT;i++) {
       const s = saved.levels[i];
@@ -398,12 +398,12 @@ function loadGameState() {
       for (const m of MILESTONES) if (m<=l.completed && Number.isInteger(s.chests?.[m]) && s.chests[m]>=0 && s.chests[m]<REWARDS.length) l.chests[m]=s.chests[m];
       previousComplete=l.completed===FACTS_PER_LEVEL;
     }
-    gameState=next;
+    gameState=next;if(saved.name && saved.name!==next.name){try{localStorage.setItem(STORAGE_KEY,JSON.stringify({...saved,name:next.name}));}catch{saveAvailable=false;}}
     gameState.currentLevel=Math.min(boundedInt(saved.currentLevel,1,TABLE_COUNT),unlockedLevel());
   } catch (_) {gameState=freshState();toast('تعذر قراءة الحفظ السابق؛ بدأت نسخة سليمة من اللعبة.');}
 }
 function saveGameState() {
-  try {localStorage.setItem(STORAGE_KEY,JSON.stringify(gameState));saveAvailable=true;}
+  try {localStorage.setItem(STORAGE_KEY,JSON.stringify({...gameState,name:gameState.name?'بطل الضرب':''}));saveAvailable=true;}
   catch (_) {saveAvailable=false;}
   document.querySelectorAll('.save-note').forEach(el=>{
     el.textContent = saveAvailable ? 'تقدمك محفوظ في هذا المتصفح فقط؛ استخدم الجهاز والمتصفح نفسيهما للمتابعة.' : 'الحفظ غير متاح في هذا المتصفح الآن؛ سيبقى التقدم حتى إغلاق الصفحة فقط.';
@@ -474,7 +474,7 @@ function goToNameScreen() {
 }
 function submitPlayerName(event) {
   event?.preventDefault();const name=cleanName($('player-name-input').value);
-  if(!name){$('name-error').textContent='اكتب اسمك أولًا لنحفظ رحلتك باسمك.';$('player-name-input').focus();return;}
+  if(!name){$('name-error').textContent='اختر لقبًا تدريبيًا للمتابعة.';$('player-name-input').focus();return;}
   gameState.name=name;saveGameState();refreshStart();AudioEngine.effect();showLevels();
 }
 function toggleSound() {gameState.muted=!gameState.muted;saveGameState();updateHUD();AudioEngine.effect();}

@@ -42,7 +42,7 @@
     "id": "nafis-stars",
     "title": "نجوم نافس – رياضيات الصف الثالث",
     "description": "تحديات تفاعلية لمراجعة مهارات الرياضيات بأسلوب تحفيزي.",
-    "url": "https://123456789fh.github.io/Nafis-Stars/",
+    "url": "practice/nafis-stars/index.html",
     "group": "games",
     "status": "مستودع عام مُراجع",
     "kind": "لعبة تدريبية"
@@ -87,7 +87,7 @@
     "id": "nafis-weekly",
     "title": "خطة نافس والتدريب الأسبوعي",
     "description": "أداة لتنظيم الخطط والتدريبات والاختبارات الأسبوعية بحسب المهارة.",
-    "url": "https://123456789fh.github.io/Compete-3/",
+    "url": "practice/nafis-plan/index.html",
     "group": "tools",
     "status": "وظائف عامة مُراجَعة",
     "kind": "أداة للمعلمة"

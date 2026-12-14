@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#114e4c">
+  <title>سباق النجوم | رحلة إلى شاطئ الكنز</title>
+  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="effects.css">
+  <link rel="stylesheet" href="adventure.css">
+  <link rel="stylesheet" href="scene.css">
+  <link rel="stylesheet" href="learning.css">
+  <link rel="stylesheet" href="results.css">
+  <link rel="stylesheet" href="math.css">
+</head>
+<body>
+  <a class="skip" href="#app">انتقل إلى المحتوى</a>
+  <header id="topbar">
+    <div class="top-inner">
+      <button class="brand" type="button" id="brandHome"><img src="assets/logo.webp" alt="شعار ملتقى التعليم التفاعلي"><span><strong>ملتقى التعليم التفاعلي</strong><small>رياضيات الصف الثالث</small></span></button>
+      <nav id="mainnav" aria-label="التنقل الرئيسي">
+        <button type="button" data-nav="home">الرئيسية</button>
+        <button type="button" data-nav="bank">بنك الأسئلة</button>
+      </nav>
+      <div class="tools">
+        <button type="button" id="motionBtn" class="tool" aria-label="تقليل الحركة"></button>
+        <button type="button" id="soundBtn" class="tool" aria-label="كتم الصوت"></button>
+        <button type="button" id="themeBtn" class="tool" aria-label="تفعيل الوضع الليلي"></button>
+      </div>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer id="sitefooter"><img src="assets/logo.webp" alt=""><b>أ/ فاطمة هزازي</b><i></i><span>ملتقى معلمي ومعلمات الرياضيات</span><i></i><span>ملتقى التعليم التفاعلي</span></footer>
+  <dialog id="confirmDialog"><h2 id="confirmTitle"></h2><p id="confirmText"></p><div class="actions"><button class="primary" id="confirmYes">نعم</button><button class="secondary" id="confirmNo" autofocus>تراجع</button></div></dialog>
+  <script src="math-text.js"></script>
+  <script src="questions.js"></script>
+  <script src="effects.js"></script>
+  <script src="learning.js"></script>
+  <script src="scene.js"></script>
+  <script src="results.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
