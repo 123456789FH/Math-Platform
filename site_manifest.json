@@ -1,17 +1,19 @@
 {
   "site_name": "منصة الرياضيات الرقمية الذكية",
   "author": "أ/ فاطمة هزازي",
-  "repo_proposal": "Fatimah-Math-Hub",
-  "published": false,
+  "repo_proposal": "Math-Platform",
   "independent_from_compass": true,
-  "catalog_entries": 150,
+  "catalog_entries": 286,
   "minecraft_worlds": 2,
-  "nafis_resources": 8,
+  "nafis_resources": 11,
   "sections": {
-    "games": 101,
-    "files": 26,
-    "quizzes": 12,
-    "stories": 11
+    "games": 122,
+    "quizzes": 34,
+    "presentations": 15,
+    "teachers": 7,
+    "activities": 50,
+    "files": 33,
+    "stories": 25
   },
   "minecraft": [
     {
@@ -28,15 +30,15 @@
     }
   ],
   "nafis_groups": {
+    "tools": 4,
+    "models": 3,
     "games": 2,
-    "models": 2,
-    "tools": 2,
     "videos": 2
   },
-  "public_url": null,
+  "public_url": "https://123456789fh.github.io/Math-Platform/",
   "has_student_records": false,
-  "status": "draft-site-ready-for-independent-repository",
-  "new_items_added": 24,
-  "preexisting_links_not_readded": 7,
-  "new_items_verification": "Verified public GitHub repositories and their page titles, full classroom functionality validation pending"
+  "status": "update-ready",
+  "new_items_added": 139,
+  "new_items_verification": "Published destinations checked for page availability. Local additions are bundled with this update.",
+  "total_resources": 299
 }

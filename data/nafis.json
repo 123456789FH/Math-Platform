@@ -1,5 +1,44 @@
 [
   {
+    "id": "mh-8365127e632",
+    "title": "مِهارة • الرياضيات التفاعلية",
+    "description": "اختر من ٤٢ مهارة، وتدرّب على الأداء والتفكير الرياضي وتابع تقدّمك.",
+    "url": "https://mahara-learning.pages.dev/",
+    "addedOrder": 31,
+    "art": "present",
+    "keywords": "",
+    "cta": "افتح المورد",
+    "group": "tools",
+    "kind": "تدريب نافس",
+    "status": "مورد تعليمي"
+  },
+  {
+    "id": "mh-87b3d83a05a",
+    "title": "محاكاة مهارات الرياضيات",
+    "description": "تدرّب على المهارات واختر مسار المراجعة استعدادًا للاختبارات الوطنية.",
+    "url": "https://123456789fh.github.io/Compete-/",
+    "addedOrder": 32,
+    "art": "test",
+    "keywords": "",
+    "cta": "افتح المورد",
+    "group": "models",
+    "kind": "تدريب نافس",
+    "status": "مورد تعليمي"
+  },
+  {
+    "id": "mh-05e536dfa1f",
+    "title": "نواتج تعلّم الرياضيات ٢٠٢٦",
+    "description": "ملخّص تعليمي للمجالات الأربعة ونواتج التعلّم الـ١٣ ومؤشراتها الـ٤٥ للصف الثالث.",
+    "url": "assets/lessons/nafs.pdf",
+    "addedOrder": 33,
+    "art": "file",
+    "keywords": "",
+    "cta": "افتح الملف",
+    "group": "tools",
+    "kind": "ملخّص PDF",
+    "status": "مورد تعليمي"
+  },
+  {
     "id": "nafis-stars",
     "title": "نجوم نافس – رياضيات الصف الثالث",
     "description": "تحديات تفاعلية لمراجعة مهارات الرياضيات بأسلوب تحفيزي.",
