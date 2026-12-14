@@ -255,21 +255,6 @@
     "type": "resource"
   },
   {
-    "id": "mh-006d979a557",
-    "title": "مدرسة الرياضيات الذكية",
-    "description": "جرّب محاكاة فريق الرياضيات في التخطيط لمعالجة صعوبة تعلّم الضرب في ٦.",
-    "url": "assets/lessons/school.html",
-    "addedOrder": 18,
-    "art": "teacher",
-    "keywords": "تخطيط نافس",
-    "cta": "افتح المحاكاة",
-    "topic": "multiplication",
-    "skillId": "multiplication",
-    "section": "teachers",
-    "format": "محاكاة للمعلمين والمعلمات",
-    "type": "resource"
-  },
-  {
     "id": "mh-e4c62322594",
     "title": "ومضة للتدريب",
     "description": "جهّز ورشة أو مسابقة، أو انضم إلى جولة تدريبية برمز المشاركة.",

@@ -3,14 +3,14 @@
   "author": "أ/ فاطمة هزازي",
   "repo_proposal": "Math-Platform",
   "independent_from_compass": true,
-  "catalog_entries": 286,
+  "catalog_entries": 285,
   "minecraft_worlds": 2,
   "nafis_resources": 11,
   "sections": {
     "games": 122,
     "quizzes": 34,
     "presentations": 15,
-    "teachers": 7,
+    "teachers": 6,
     "activities": 50,
     "files": 33,
     "stories": 25
@@ -38,7 +38,7 @@
   "public_url": "https://123456789fh.github.io/Math-Platform/",
   "has_student_records": false,
   "status": "update-ready",
-  "new_items_added": 139,
+  "new_items_added": 138,
   "new_items_verification": "Published destinations checked for page availability. Local additions are bundled with this update.",
-  "total_resources": 299
+  "total_resources": 298
 }
