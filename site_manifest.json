@@ -3,16 +3,16 @@
   "author": "أ/ فاطمة هزازي",
   "repo_proposal": "Math-Platform",
   "independent_from_compass": true,
-  "catalog_entries": 285,
+  "catalog_entries": 294,
   "minecraft_worlds": 2,
-  "nafis_resources": 11,
+  "nafis_resources": 13,
   "sections": {
+    "files": 36,
+    "presentations": 17,
+    "teachers": 10,
     "games": 122,
     "quizzes": 34,
-    "presentations": 15,
-    "teachers": 6,
     "activities": 50,
-    "files": 33,
     "stories": 25
   },
   "minecraft": [
@@ -30,15 +30,15 @@
     }
   ],
   "nafis_groups": {
+    "models": 5,
     "tools": 4,
-    "models": 3,
     "games": 2,
     "videos": 2
   },
   "public_url": "https://123456789fh.github.io/Math-Platform/",
   "has_student_records": false,
   "status": "update-ready",
-  "new_items_added": 138,
-  "new_items_verification": "Published destinations checked for page availability. Local additions are bundled with this update.",
-  "total_resources": 298
+  "new_items_added": 11,
+  "new_items_verification": "New resources are bundled locally. Links from all eleven glossary chapters checked.",
+  "total_resources": 309
 }

@@ -99,6 +99,8 @@ illustration.teacher='<g transform="translate(5 2)">'+chart+bars+'</g><circle cx
 illustration.boardMath=illustration.math+aGroup('<g transform="translate(25 9) scale(.9)">'+pen+'</g>','gd-pencil');
 const bookNumber=(n)=>graphicBook+`<g transform="translate(58 24) rotate(-8)"><rect height="50" width="50" rx="12" fill="url(#ink)" stroke="#fff" stroke-width="3"/><text x="25" y="35" font-size="30" text-anchor="middle" font-family="ForumSans,Arial" font-weight="700" fill="#ffd589">${n}</text></g>`+aGroup(shine(153,42,.83),'gd-drift');
 '٠١٢٣٤٥٦٧٨٩'.split('').forEach((n,i)=>{illustration['t'+i]=bookNumber(n)});
+illustration.balloon='<path d="M94 83L102 116M126 83L118 116" stroke="url(#ink)" stroke-width="3"/><path d="M98 111h24l-3 17h-18z" fill="url(#metal)" stroke="url(#ink)" stroke-width="2"/><path d="M98 97Q43 43 86 22Q110 8 134 22Q177 43 122 97Z" fill="url(#ink)" stroke="#fff" stroke-width="2"/><path d="M107 16Q67 39 102 96H119Q155 39 113 16Z" fill="url(#metal)"/><path d="M110 16Q92 45 110 96Q128 45 110 16Z" fill="url(#sheet)"/>'+aGroup(shine(48,75,.55)+shine(166,32,.6),'gd-drift');
+illustration.wheelOfNames='<path d="M87 129L110 71L133 129Z" fill="url(#ink)"/><circle cx="110" cy="65" r="53" fill="url(#ink)"/>'+repeat(8,i=>`<path d="M110 65V16A49 49 0 0 1 144.65 30.35Z" transform="rotate(${i*45} 110 65)" fill="url(#${i%2?'sheet':'metal'})"/>`)+'<circle cx="110" cy="65" r="13" fill="url(#ink)"/><path d="M99 6h22l-11 25z" fill="#0b2442" stroke="#fff" stroke-width="1.5"/>';
 illustration.t10=bookNumber('١٠');
 illustration.pattern=chart+repeat(5,i=>`<rect x="${61+i*20}" y="${43+(i%2)*17}" width="16" height="16" rx="${i%2?8:2}" fill="${i%2?gold:navy}"/>`)+aGroup(magnifier,'gd-search');
 smallShapes.present='<path d="M7 10H57M32 42V50L21 57M32 50L43 57" stroke="currentColor" stroke-width="5"/><rect x="10" y="10" width="44" height="32" rx="3" stroke="currentColor" stroke-width="4"/><path d="M27 17L42 26L27 35Z" fill="url(#metal)"/>';
@@ -374,10 +376,10 @@ const glassIcon='<svg class="gd-action-icon" viewBox="0 0 24 24" aria-hidden="tr
 function latestLink(){return `<a class="gd-heading-action newest-link" href="#latest" data-go="latest">${starIcon} أحدث الإضافات</a>`}
 function newTile(x){
  const kind=entryType(x), look=x.art||'learn';
- const act=x.cta||SECTIONS[kind][2],doc=/\.(pptx|docx)$/i.test(x.url);
+ const act=x.cta||SECTIONS[kind][2],doc=/\.(pptx|docx|zip)$/i.test(x.url);
  const meta=kind==='nafis'?x.kind:x.format;
  return `<a class="tile fresh-card gd-tone${(x.addedOrder-1)%3}" href="${esc(x.url)}" ${doc?'download':'target="_blank" rel="noopener noreferrer"'} aria-label="${esc(x.title+'، '+act+(doc?'':'، يفتح في تبويب جديد'))}" data-new="${x.addedOrder}">
-  <span class="gd-visual">${Studio.cover(look,x.addedOrder)}<span class="fresh-flag">${starIcon}جديد</span></span>
+  <span class="gd-visual">${x.id==='muajami'?'<img class="gl-cover" loading="lazy" src="muajami/cover.png" alt="">':Studio.cover(look,x.addedOrder)}<span class="fresh-flag">${starIcon}جديد</span></span>
   <div class="body"><span class="meta">${esc(meta)}</span><h4>${esc(x.title)}</h4><p>${esc(x.description)}</p><span class="action">${esc(act)}${doc?'↓':Studio.actionIcon('more')}</span></div></a>`
 }
 const amount=n=>n===1?'مورد واحد':n===2?'موردان':numer(n)+' '+(n===0||n>=3&&n<=10?'موارد':'موردًا');
@@ -408,15 +410,28 @@ function home(){
  const selected=['s-fractions','g-division2','g-geometry-solids','g-data-symbols'].map(id=>CATALOG.find(x=>x.id===id)).filter(Boolean);
  const tools=`<div class="shelf-actions">${latestLink()}<a class="gd-heading-action" data-go="search" href="#search" aria-label="البحث في المكتبة" title="البحث في المكتبة">${glassIcon}<span>البحث</span></a><a class="gd-heading-action mahara-action" href="https://mahara-learning.pages.dev/" target="_blank" rel="noopener noreferrer">${Studio.actionIcon('more')} منصة مِهارة</a></div>`;
  return `${Studio.heading('مكتبة الرياضيات','تعلّم باللعب والاكتشاف',tools)}
+ <section class="gl-main" aria-labelledby="gl-heading">
+ <a class="gl-thumb" href="muajami/index.html" tabindex="-1" aria-hidden="true"><img width="78" height="110" alt="" src="muajami/cover.png"></a>
+ <div class="gl-info">
+  <h2 id="gl-heading"><a href="muajami/index.html">مُعجمي الرياضي</a><span>١١ فصلًا</span></h2>
+  <p>ابحث عن معنى كلمة، واستمع إلى شرحها، ثم اختبر مفرداتك.</p>
+ </div>
+ <div class="gl-links">
+  <a class="gl-cta" href="muajami/index.html">افتح المعجم ${Studio.actionIcon('arrow')}</a>
+  <a href="muajami/book.pdf" download="معجمي-الرياضي.pdf">تحميل الكتاب <bdi>PDF</bdi> ↓</a>
+ </div>
+</section>
+
  <div class="gd-features">${ORDER.map((id,i)=>{const [name,,pic,desc,action]=shelves[id];return Studio.feature(pic,i,resourceCount(id),name,desc,action,`data-go="${id}"`)}).join('')}</div>
  <div class="metrics">${[[numer(CATALOG.length+NAFIS.length+WORLDS.length),'إجمالي الموارد'],[numer(counts.games),'لعبة وتطبيق'],[numer(counts.presentations),'عرضًا تفاعليًا'],[numer(counts.quizzes),'اختبارًا']].map(([v,t])=>`<div class="metric"><strong>${v}</strong><small>${t}</small></div>`).join('')}</div>
- <div class="section-title"><div><span class="eyebrow">ألعاب واختبارات</span><h2>أحدث الإضافات</h2></div><a href="#latest" class="gd-heading-action" data-go="latest">عرض الكل ${Studio.actionIcon('arrow')}</a></div><div class="cards batch-cards">${newEntries.slice(0,6).map(newTile).join('')}</div>
+ <div class="section-title"><div><span class="eyebrow">من موارد الصف الثالث</span><h2>أحدث الإضافات</h2></div><a href="#latest" class="gd-heading-action" data-go="latest">عرض الكل ${Studio.actionIcon('arrow')}</a></div><div class="cards batch-cards">${newEntries.slice(0,6).map(newTile).join('')}</div>
  <div class="section-title"><div><span class="eyebrow">من أعمال المكتبة</span><h2>موارد مختارة</h2></div></div><div class="cards">${selected.map(tile).join('')}</div>`;
 }
 
 function installMenu(){
  const menu=document.getElementById('side');
- menu.innerHTML=`<button class="gd-hide" type="button">إغلاق القائمة ×</button><nav class="gd-navigation" aria-label="أقسام المنصة">${['home',...ORDER,'about'].map((id,i)=>{
+ menu.innerHTML=`<button class="gd-hide" type="button">إغلاق القائمة ×</button><nav class="gd-navigation" aria-label="أقسام المنصة">${['home','dictionary',...ORDER,'about'].map((id,i)=>{
+ if(id==='dictionary')return Studio.entry(numer(i+1),'مُعجمي الرياضي','مفردات الفصول والأنشطة','book','href="muajami/index.html"',false,true);
  const [name,pic]=id==='home'?['الرئيسية','home']:id==='about'?['عن صاحبة المنصة','user']:shelves[id];
  const note=id==='home'?'استكشف أقسام المنصة':id==='about'?'السيرة والاعتمادات':id==='minecraft'?'عالمان تفاعليان':resourceCount(id);
  return Studio.entry(numer(i+1),name,note,pic,`data-nav="${id}" data-go="${id}"`)
@@ -502,7 +517,7 @@ function nafisCard(item){if(item.addedOrder)return newTile(item);const pending=i
 function nafis(){const filtered=NAFIS.filter(x=>(state.topic==='all'||x.group===state.topic)&&(!state.query||matches(x,state.query)));
  const groups=state.topic==='all'?NAFIS_GROUPS:NAFIS_GROUPS.filter(x=>x[0]===state.topic);
  return `<header class="nafis-banner"><div><span class="eyebrow">ركن الاختبارات الوطنية · رياضيات ثالث ابتدائي</span><h1>نافس بثقة… وتقدّم بمهارة</h1><p>ألعاب ونماذج ومصادر تدريبية مصنّفة؛ كل بطاقة تفتح النشاط المقصود مباشرة في تبويب مستقل.</p></div><div class="nafis-banner-mark" aria-hidden="true">${ico('target')}</div></header>${subnav()}
- <div class="search-row"><label><span class="sr-only">ابحث في ركن نافس</span><input id="search" type="search" value="${esc(state.query)}" placeholder="ابحث عن النموذج أو النشاط أو المهارة..." autocomplete="off"></label><small>${numer(filtered.length)} موارد</small></div>
+ <div class="search-row"><label><span class="sr-only">ابحث في ركن نافس</span><input id="search" type="search" value="${esc(state.query)}" placeholder="ابحث عن النموذج أو النشاط أو المهارة..." autocomplete="off"></label><small>${amount(filtered.length)}</small></div>
  <div class="topics nafis-topics"><button class="topic-chip ${state.topic==='all'?'active':''}" data-topic="all">جميع موارد نافس <span>${numer(NAFIS.length)}</span></button>${NAFIS_GROUPS.map(([id,name])=>`<button class="topic-chip ${state.topic===id?'active':''}" data-topic="${id}">${name} <span>${numer(NAFIS.filter(x=>x.group===id).length)}</span></button>`).join('')}</div>
  ${groups.map(([id,name,desc])=>{const items=filtered.filter(x=>x.group===id);if(!items.length)return '';return `<section class="topic-group nafis-group"><div class="group-head"><div><h3>${name}</h3><p>${desc}</p></div><small>${numer(items.length)} مواد</small></div><div class="nafis-grid">${items.map(nafisCard).join('')}</div></section>`}).join('')||'<div class="empty">لا توجد موارد مطابقة. غيّر البحث أو التصنيف.</div>'}
  <div class="minecraft-instructions nafis-note"><h3>إرشاد تربوي</h3><p>هذه موارد تدريبية لتعلّم مهارات الرياضيات، وليست نماذج رسمية صادرة عن هيئة تقويم التعليم والتدريب. بعض الفيديوهات تحتاج مراجعة عنوانها ومحتواها قبل اعتمادها في الحصة. نتائج الروابط الخارجية لا تنتقل تلقائيًا إلى المنصة.</p></div>`}
