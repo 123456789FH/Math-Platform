@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="application-name" content="نجوم جداول الضرب">
+<meta name="author" content="أ/ فاطمة هزازي">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15167d">
+<meta name="description" content="مسابقة صفية بعجلة الأسماء وتقرير للمعلم، وتدريب فردي على جداول الضرب من ١ إلى ٩ مع شهادة إتقان.">
+<title>نجوم جداول الضرب | أ/ فاطمة هزازي</title>
+
+<link rel="stylesheet" href="style.css">
+</head><body>
+<svg style="position:absolute;width:0;height:0;pointer-events:none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<radialGradient id="gold" cx=".46" cy=".33" r=".70">
+<stop stop-color="#fff47d"/><stop offset="0.43" stop-color="#ffdc28"/><stop offset="0.78" stop-color="#ffb413"/><stop offset="1" stop-color="#ed8209"/></radialGradient>
+<path id="starOutline" d="M-4.3 -18.9 Q0 -26.5 4.3 -18.9 L9 -10.1 L18.8 -8.6 Q26.5 -7.4 21.2 -1.7 L14.2 5.4 L15.8 15.1 Q16.9 23 9.8 19.5 L0 14.7 L-9.8 19.5 Q-16.9 23 -15.8 15.1 L-14.2 5.4 L-21.2 -1.7 Q-26.5 -7.4 -18.8 -8.6 L-9 -10.1 Z"/>
+<g id="star">
+<use href="#starOutline" fill="#d08a28" transform="translate(0 2.8)" opacity="0.25"/>
+<use href="#starOutline" fill="#ec8f0b" transform="translate(0 1.5)" stroke="#e88311" stroke-width="1.15"/>
+<use href="#starOutline" fill="url(#gold)" stroke="#f7a411" stroke-width="1.2"/>
+<path d="M-7.4 -10.7 L-3.2 -18 Q-1 -22.1 1.4 -20.2" fill="none" stroke="#fff8b6" stroke-width="2.6" stroke-linecap="round"/>
+<ellipse cx="-16.6" cy="-5.6" rx="3.9" ry="1.5" transform="rotate(-11 -16.6 -5.6)" fill="#fffcac"/>
+<ellipse cx="-9.8" cy="4.6" rx="3.1" ry="1.9" fill="#ff8867"/><ellipse cx="9.8" cy="4.6" rx="3.1" ry="1.9" fill="#ff8867"/>
+<g stroke="#632c27" stroke-width="2.45" fill="none" stroke-linecap="round">
+<path d="M-9 0.2 Q-6.8 -4.3 -4.4 0.2 M4.4 0.2 Q6.8 -4.3 9 0.2 M-3.5 4.3 Q0 9.6 3.5 4.3"/></g>
+</g>
+<path id="tw" d="M0 -23 Q2 -3 19 0 Q2 2.6 0 23 Q-3 3 -19 0 Q-2 -3 0 -23Z"/>
+
+<symbol id="ic-speaker" viewBox="0 0 24 24"><path d="M11 4 5.9 8H2v8h3.9l5.1 4zm4.2 4a6 6 0 0 1 0 8m3.3-11a10.4 10.4 0 0 1 0 14"/></symbol>
+<symbol id="ic-silent" viewBox="0 0 24 24"><path d="M11 4 5.9 8H2v8h3.9l5.1 4zm5 5 6 6m-6 0 6-6"/></symbol>
+<symbol id="ic-reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2.2 8.3"/></symbol>
+<symbol id="ic-expand" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+<symbol id="ic-shrink" viewBox="0 0 24 24"><path d="M3 9h5V4m8 0v5h5M3 15h5v5m8 0v-5h5"/></symbol>
+<symbol id="ic-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="ic-erase" viewBox="0 0 24 24"><path d="m2 12 6-8h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H8zM11.5 9l6 6m-6 0 6-6"/></symbol>
+<symbol id="ic-ok" viewBox="0 0 24 24"><path d="m4 12 5.5 5.5L20 6.5"/></symbol>
+<symbol id="ic-dice" viewBox="0 0 24 24"><g transform="rotate(-13 12 12)"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M8 8h.01M12 12h.01M16 16h.01"/></g></symbol>
+<symbol id="ic-bulb" viewBox="0 0 24 24"><path d="M9 18c0-3-4-4-4-9a7 7 0 0 1 14 0c0 5-4 6-4 9zM10 22h4M10 9q0-2 2-2"/></symbol>
+<symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol><symbol id="ic-home" viewBox="0 0 24 24"><path d="M2 11 12 3l10 8m-17-2v12h5v-7h4v7h5V9"/></symbol><symbol id="ic-adjust" viewBox="0 0 24 24"><path d="M4 7h3m5 0h8M4 17h8m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></symbol></defs></svg>
+<main id="app" class="stage welcomeView">
+ <div class="sky" aria-hidden="true"></div>
+ <header id="hero">
+  <h1 class="sr">جداول الضرب</h1>
+  <div class="tools">
+   <div class="identityBar"><img id="brandLogo" src="logo.webp" alt="شعار ملتقى التعليم التفاعلي" width="80" height="80"><button id="homeBtn" class="tool" aria-label="الرئيسية" title="الرئيسية" hidden><svg class="icon"><use href="#ic-home"/></svg></button></div><button id="myScore" type="button" class="tally" aria-label="عرض تقدّمي">
+    <svg class="badge" aria-hidden="true" viewBox="-25 -25 50 50"><use href="#star"/></svg>
+    <div><div class="scoreLine"><span id="scoreText">نجومي</span><strong class="digits" id="score">٠</strong><span class="goal">من ٩٩</span></div><div class="bar"><i id="progress"></i></div></div>
+   </button><div class="toolsLeft">
+    <button type="button" class="tool" id="sound" title="كتم الصوت" aria-label="كتم الصوت" aria-pressed="true"><svg class="icon"><use href="#ic-speaker"/></svg></button>
+    <button type="button" class="tool" id="screen" title="ملء الشاشة" aria-label="ملء الشاشة" hidden><svg class="icon"><use href="#ic-expand"/></svg></button>
+    <button type="button" class="tool" id="prefs" title="إعدادات الصوت" aria-label="إعدادات الصوت"><svg class="icon"><use href="#ic-adjust"/></svg></button>
+   </div>
+  </div>
+  <div class="invite" id="invite" hidden><button id="statsBtn" class="muted">تقدّمي</button><p id="intro">اضغط على <b>؟</b><span class="instructionTail">واكتب الناتج</span></p><button id="random" type="button"><svg class="icon"><use href="#ic-dice"/></svg><span>سؤال مفاجئ</span></button></div>
+ </header>
+ <section id="studio">
+ <section id="home" class="view">
+  <h2 class="welcome">كيف تريد أن تلعب؟</h2>
+  <div class="portals">
+   <button class="portal personal" id="solo">
+    <span class="medalArt"><svg viewBox="0 0 190 156" aria-hidden="true">
+     <ellipse fill="#165d9b" cx="95" cy="138" rx="63" ry="6" opacity=".14"/>
+     <path d="m23 95 72 8 72-8-4 34-68 11-68-11Z" fill="#00827c" stroke="#056073" stroke-width="4" stroke-linejoin="round"/>
+     <path d="M95 132Q59 116 30 120L24 82Q61 74 95 98Q129 74 166 82L160 120Q131 116 95 132Z" fill="#c6e3fc" stroke="#36519b" stroke-width="3"/>
+     <path d="M95 126Q59 108 31 114L23 76Q57 69 95 95Q133 69 167 76L159 114Q131 108 95 126Z" fill="#fffef8" stroke="#688dd1" stroke-width="2.5"/>
+     <g stroke="#9dbee1" stroke-linecap="round" stroke-width="3" fill="none"><path d="M95 95V125M39 94q17 0 34 8m-32 2q15 0 28 6M151 94q-17 0-34 8m32 2q-15 0-28 6"/></g>
+     <path d="M133 111l13-2-3 24-6-5-8 6Z" fill="#fc5487"/>
+     <g transform="translate(95,52) scale(1.98) rotate(-8)"><use href="#star"/></g>
+     <use href="#tw" fill="#ffb313" transform="translate(31,46) scale(.52)"/><use href="#tw" fill="#00b4a4" transform="translate(159,24) scale(.55)"/>
+     <circle cx="49" cy="22" r="4" fill="#ff7485"/><circle cx="150" cy="62" r="4" fill="#8f6ad7"/>
+    </svg></span>
+    <strong>تدريب فردي</strong><span class="lead">اجمع ٩٩ نجمة واحصل على شهادة الإتقان</span>
+    <span class="go">أنا طالب <svg class="icon"><use href="#ic-arrow"/></svg></span>
+   </button>
+   <button class="portal group" id="class">
+    <span class="medalArt"><canvas id="miniWheel" aria-hidden="true"></canvas></span>
+    <strong>مسابقة صفية</strong><span class="lead">أَدِر عجلة الأسماء وتابع نتائج الطلاب</span>
+    <span class="go">أنا معلم <svg class="icon"><use href="#ic-arrow"/></svg></span>
+   </button>
+  </div>
+ </section>
+ <section class="view paper slim" hidden id="identity">
+   <h2>تدريب فردي</h2>
+   <p class="sub">اكتب اسمك كما تريده أن يظهر في الشهادة.</p>
+   <form id="profileForm">
+    <label for="playerName">اسم الطالب</label>
+    <input type="text" class="edit" id="playerName" maxlength="55" placeholder="اسمك هنا" autocomplete="off" required>
+    <p class="smallNote" id="prior"></p>
+    <button class="cta" id="startPractice">ابدأ التدريب</button>
+   </form>
+   <p class="tip">لكل مسألة نجمة. أتقن الجداول التسعة لتحصل على الشهادة.</p>
+   <button class="quiet" id="removeProfile" hidden>مسح التقدّم المحفوظ</button>
+ </section>
+ <section class="view paper" hidden id="review">
+  <div class="between"><h2>تقدّمي في الجداول</h2><button class="muted" id="returnBoard">لوحة الجداول</button></div>
+  <div class="summary" id="summary"></div>
+  <div class="masterGrid" id="masterGrid"></div>
+  <div id="practiceAlert" class="tip"></div>
+  <div class="rowActions">
+   <button class="cta" id="workMissed">راجع الأخطاء</button>
+   <button class="cta" id="getCert">عرض الشهادة</button>
+   <button class="muted" id="keepGoing">واصل التدريب</button>
+  </div>
+  <div id="myMistakes"></div>
+  <div class="rowActions"><button class="quiet" id="editStudent">تغيير الطالب</button><button class="quiet danger" id="resetPractice">إعادة التدريب من الصفر</button></div>
+ </section>
+ <section class="view paper" id="diploma" hidden>
+   <div class="between"><h2>شهادة الإتقان</h2><button class="muted" id="backStats">تقدّمي</button></div>
+   <canvas id="certificate" role="img" aria-label="شهادة إتقان باسم الطالب"></canvas>
+   <div class="rowActions"><button id="saveDiploma" class="cta">تحميل الشهادة PDF</button><button class="muted" id="saveImage">حفظ كصورة</button></div>
+ </section>
+ <section class="view paper" hidden id="setup">
+   <div class="between"><h2>مسابقة صفية</h2><button class="muted" id="latest">نتائج المسابقة</button></div>
+   <div id="resumeBox" class="resume" hidden><span id="resumeText"></span><button class="cta" id="resumeClass">متابعة المسابقة</button></div>
+   <form id="rosterForm">
+    <div class="twoCol">
+     <div><div class="between"><label for="roster">أسماء الطلاب</label><span id="rosterCount"></span></div>
+     <textarea class="edit" id="roster" rows="6" placeholder="اكتب أو الصق الأسماء، كل اسم في سطر" autocomplete="off" required></textarea>
+     <div class="between"><span class="smallNote">يمكن الفصل بفاصلة أيضًا.</span><button type="button" class="quiet" id="emptyRoster">مسح القائمة</button></div></div>
+     <div><div class="between"><span class="label">جداول المسابقة</span><button type="button" class="quiet" id="toggleTables">إلغاء الكل</button></div>
+      <div id="selectTables" role="group" aria-label="اختيار الجداول"></div>
+      <label for="turns">عدد الأسئلة لكل طالب</label>
+      <select class="edit" id="turns"></select>
+      <p class="smallNote" id="classHint"></p>
+     </div>
+    </div>
+    <p id="setupError" role="alert" class="error"></p>
+    <button id="startClass" class="cta">انتقل إلى عجلة الأسماء</button>
+   </form>
+   <p class="smallNote">تُحفظ الأسماء والنتائج في هذا المتصفح على جهاز المسابقة. يمكنك حذفها من صفحة النتائج.</p>
+ </section>
+ <section class="view paper" hidden id="round">
+   <div class="between"><h2>عجلة الأسماء</h2><button id="classResults" class="muted">نتائج المسابقة</button></div>
+   <div class="arena">
+    <button id="wheelButton" aria-label="تدوير عجلة الأسماء"><canvas id="wheel" aria-hidden="true"></canvas></button>
+    <div class="roundInfo">
+     <div class="roundPill" id="roundNo"></div>
+     <h3 id="winner" aria-live="polite">مَن صاحب الدور؟</h3>
+     <p id="remaining"></p><button class="cta" id="spin">أَدِر العجلة</button>
+     <button id="respick" class="quiet" hidden>إعادة الاسم إلى العجلة</button>
+     <p id="wNote" class="smallNote"></p>
+    </div>
+   </div>
+   <div id="team" class="team"></div>
+   <button class="quiet" id="editClass">إعدادات المسابقة</button>
+ </section>
+ <section class="view paper" id="leaderboard" hidden>
+   <div class="between"><h2>نتائج المسابقة</h2><button class="muted" id="classBack">العودة إلى العجلة</button></div>
+   <div class="summary" id="classSummary"></div>
+   <div class="rowActions"><button class="cta" id="pdfClass">تحميل التقرير PDF</button><button class="muted" id="setupAgain">مسابقة جديدة</button></div>
+   <div id="scores"></div><div id="classMistakes"></div>
+   <button id="forget" class="quiet danger">حذف الأسماء والنتائج من الجهاز</button>
+ </section>
+</section>
+<nav id="choices" hidden aria-label="اختر جدول الضرب"></nav>
+ <div id="board" hidden role="region" aria-label="جداول الضرب من ١ إلى ٩">
+   <div class="band" id="topRow"></div>
+   <div class="band" id="bottomRow"></div>
+ </div>
+ <div id="allDone" hidden><strong>جمعت كل النجوم!</strong><button type="button" id="playAgain">شهادة الإتقان</button></div>
+ <footer><span>أ/ فاطمة هزازي</span><i>✦</i><span>ملتقى معلمي ومعلمات الرياضيات</span><i>✦</i><span>ملتقى التعليم التفاعلي</span></footer>
+</main>
+<div id="veil" hidden>
+ <div class="modal" id="panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-top">
+   <button type="button" id="close" class="small" aria-label="إغلاق النافذة" title="العودة إلى اللوحة"><svg class="icon"><use href="#ic-close"/></svg></button>
+   <h2 id="modalTitle">جدول الضرب</h2>
+   <div class="mini" aria-label="نجومي"><svg class="badge" viewBox="-25 -25 50 50"><use href="#star"/></svg><span id="miniScore" class="digits">٠</span></div>
+  </div>
+  <section id="task">
+   <div id="equation" class="problem">
+    <span id="timesA" class="digits"></span><span class="symbol">×</span><span id="timesB" class="digits"></span><span class="symbol" id="equals">=</span><input id="entry" aria-label="اكتب الناتج" class="digits" type="text" inputmode="none" maxlength="6" autocomplete="off" autocapitalize="off" spellcheck="false" dir="ltr" placeholder="؟">
+   </div>
+   <p id="feedback" aria-live="polite">اكتب الناتج أو اختر الأرقام</p>
+   <div id="keyPanel">
+    <div id="pad" aria-label="لوحة الأرقام" dir="ltr"></div>
+    <div class="actions">
+     <button class="primary" type="button" id="check"><svg class="icon"><use href="#ic-ok"/></svg>تحقّق</button>
+     <button type="button" id="erase" class="soft" aria-label="مسح آخر رقم"><svg class="icon"><use href="#ic-erase"/></svg>مسح</button>
+    </div>
+    <button id="hint" class="hint" aria-expanded="false" type="button"><svg class="icon"><use href="#ic-bulb"/></svg><span>تلميح</span></button>
+    <div id="clue" hidden></div>
+   </div>
+   <div id="reward" hidden>
+    <div id="answerGuide" hidden></div><div class="jewel" id="prize"><svg class="badge" viewBox="-25 -25 50 50"><use href="#star"/></svg><b>+١</b></div>
+    <div id="awardText" role="status"></div>
+    <div class="actions"><button id="next" class="primary" type="button">السؤال التالي</button><button type="button" class="soft" id="return">اللوحة</button></div>
+   </div>
+  </section>
+  <section id="soundPrefs" hidden><label for="pickVoice">صوت التعليقات العربية</label><select id="pickVoice" class="edit"></select><p class="smallNote" id="voiceInfo"></p><div class="rowActions"><button class="cta" id="listen">استمع إلى عيّنة</button><button class="muted" id="voiceDone">تم</button></div></section><section id="confirm" hidden>
+   <svg class="badge" viewBox="-25 -25 50 50"><use href="#star"/></svg>
+   <p id="resetNote">ستبدأ من الصفر وتُمسح النجوم السابقة من هذا الجهاز.</p>
+   <div class="actions"><button id="clear" class="primary" type="button">ابدأ من جديد</button><button type="button" class="soft" id="cancel">إلغاء</button></div>
+  </section>
+ </div>
+</div>
+<div role="status" id="notice" hidden></div><div id="fx" aria-hidden="true"></div>
+<noscript>لتشغيل اللعبة، افتح الملف بمتصفح يدعم جافاسكربت.</noscript>
+<script src="engine.js"></script>
+<script src="wheel.js"></script>
+<script src="documents.js"></script>
+<script src="game.js"></script>
+<!-- Noto Kufi Arabic and Noto Sans Arabic. Copyright 2010,2012-2020 Google Inc., 2015-2020 Google LLC. SIL OPEN FONT LICENSE Version 1.1 - PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects,
+ to support the font creation efforts
+ of academic and linguistic communities,
+ and to provide a free and open framework
+ in which fonts may be shared and improved
+ in partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied,
+ modified and redistributed freely
+ as long as they are not sold by themselves.
+ The fonts, including any derivative works,
+ can be bundled, embedded,
+ redistributed and/or sold with any software
+ provided that any reserved names are not used
+ by derivative works.
+ The fonts and derivatives, however,
+ cannot be released under any other type of license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ "Font Software" refers to the set of files
+ released by the Copyright Holder(s) under this license
+ and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such
+ after the copyright statement(s).
+ .
+ "Original Version" refers to the collection
+ of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative
+ made by adding to, deleting, or substituting --
+ in part or in whole --
+ any of the components of the Original Version,
+ by changing formats
+ or by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer,
+ technical writer or other person
+ who contributed to the Font Software.
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge,
+ to any person obtaining a copy of the Font Software,
+ to use, study, copy, merge, embed, modify, redistribute,
+ and sell modified and unmodified copies of the Font Software,
+ subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,
+ in Original or Modified Versions,
+ may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software
+ may be bundled, redistributed and/or sold with any software,
+ provided that each copy contains the above copyright notice
+ and this license.
+ These can be included either as stand-alone text files,
+ human-readable headers or in the appropriate
+ machine-readable metadata fields within text or binary files
+ as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use
+ the Reserved Font Name(s)
+ unless explicit written permission is granted
+ by the corresponding Copyright Holder.
+ This restriction only applies to the primary font name
+ as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s)
+ or the Author(s) of the Font Software
+ shall not be used to promote,
+ endorse or advertise any Modified Version,
+ except to acknowledge the contribution(s)
+ of the Copyright Holder(s) and the Author(s)
+ or with their explicit written permission.
+ .
+ 5) The Font Software,
+ modified or unmodified, in part or in whole,
+ must be distributed entirely under this license,
+ and must not be distributed under any other license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void
+ if any of the above conditions are not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS",
+ WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+ INCLUDING BUT NOT LIMITED TO
+ ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+ INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+ THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+ -->
+</body>
+</html>

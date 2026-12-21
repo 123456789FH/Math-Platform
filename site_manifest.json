@@ -3,14 +3,14 @@
   "author": "أ/ فاطمة هزازي",
   "repo_proposal": "Math-Platform",
   "independent_from_compass": true,
-  "catalog_entries": 294,
+  "catalog_entries": 295,
   "minecraft_worlds": 2,
   "nafis_resources": 13,
   "sections": {
     "files": 36,
     "presentations": 17,
     "teachers": 10,
-    "games": 122,
+    "games": 123,
     "quizzes": 34,
     "activities": 50,
     "stories": 25
@@ -38,7 +38,7 @@
   "public_url": "https://123456789fh.github.io/Math-Platform/",
   "has_student_records": false,
   "status": "update-ready",
-  "new_items_added": 11,
-  "new_items_verification": "New resources are bundled locally. Links from all eleven glossary chapters checked.",
-  "total_resources": 309
+  "new_items_added": 1,
+  "new_items_verification": "Nujoom is bundled in practice/nujoom. Individual progress and classroom results stay in the local browser.",
+  "total_resources": 310
 }
