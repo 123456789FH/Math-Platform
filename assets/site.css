@@ -44,3 +44,63 @@ html[data-theme="dark"] .level-tag{background:#4a3927;border-color:#8d754a;color
 
 .review-note{display:inline-block;align-self:flex-start;background:#fbf5e9;border:1px solid #e4d4b5;color:#8a682f;border-radius:8px;padding:5px 8px;font-size:.66rem;font-weight:800}
 html[data-theme="dark"] .review-note{background:#41382a;border-color:#867147;color:#f2dca5}
+
+/* ميزان الأعداد */
+html body .fresh-card.mizan-card{position:relative;isolation:isolate}
+html body .fresh-card.mizan-card .gd-visual {
+ background:radial-gradient(ellipse at 50% 105%,#f4fcf9 18%,#daeff4 68%,#c3e7f5);
+}
+html body .gd-visual .mizan-art{
+ position:absolute;inset:0;display:block;margin:auto;width:86%;height:86%;object-fit:contain;
+ filter:drop-shadow(0 4px 3px #1234591a);
+}
+@media(prefers-reduced-motion:no-preference){
+ .mizan-art{transition:transform .25s ease}
+ .fresh-card:is(:hover,:focus-visible) .mizan-art{transform:scale(1.04)}
+}
+html:has(#mizan-stage[open]){overflow:hidden}
+#mizan-stage{
+ position:fixed;inset:0;box-sizing:border-box;margin:auto;padding:0;border:0;
+ width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;
+ color:#fff;background:#edfafb;overflow:hidden;direction:rtl;
+}
+#mizan-stage[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#mizan-stage::backdrop{background:#092a40}
+#mizan-stage .mizan-bar{
+ display:flex;align-items:center;justify-content:space-between;gap:6px;
+ padding:calc(4px + env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) 4px max(10px,env(safe-area-inset-left,0px));
+ background:#0b3746;color:#e1f5f3;font:600 13px/1.6 "ForumSans",Tahoma,sans-serif;
+}
+#mizan-stage .mizan-back{
+ color:#fff;display:flex;align-items:center;gap:7px;min-height:36px;cursor:pointer;font:inherit;
+ background:#ffffff13;border:1px solid #ffffff45;border-radius:10px;padding:3px 12px;
+}
+#mizan-stage .mizan-back:hover{background:#ffffff2b}
+#mizan-stage .mizan-back:focus-visible{outline:2px solid #ffd77d;outline-offset:1px}
+#mizan-stage iframe{width:100%;height:100%;min-height:0;display:block;border:0;background:#dbf3ff}
+@media(max-width:405px),(max-height:470px){
+ #mizan-stage .mizan-bar{padding-block:2px}
+}
+
+html body .mizan-card .mizan-actions{
+ display:flex;flex-wrap:wrap;gap:7px;align-items:stretch;margin-top:auto;
+}
+html body .mizan-card .mizan-actions .action{
+ flex:1 1 99px;width:auto;margin:0;min-height:42px;white-space:nowrap;text-decoration:none;padding:6px 9px;gap:6px;
+}
+.mizan-card .mizan-actions .action::after{content:"";position:absolute;inset:0}
+html body .mizan-video{
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;
+ padding:4px 10px;font:700 .82rem/1.6 "ForumSans",Tahoma,sans-serif;
+ text-decoration:none;min-height:36px;box-sizing:border-box;border-radius:10px;
+ color:#173f56;background:#fff;border:1px solid #b4ced6;
+}
+html body .mizan-card .mizan-video{position:relative;z-index:1;flex:1 1 122px}
+html body .mizan-video:hover{background:#e0f4f6}
+html body .mizan-video:focus-visible,.mizan-actions .action:focus-visible{outline:3px solid #efa317;outline-offset:1px}
+html[data-theme=dark] body .mizan-card .gd-visual{background:radial-gradient(ellipse at bottom,#255368,#142e4c)}
+#mizan-stage .mizan-video{border-color:#ffffff30;background:#ffffff13;color:#fff}
+#mizan-stage .mizan-video:hover{background:#ffffff2b}
+@media(max-width:380px){
+ #mizan-stage .mizan-video,#mizan-stage .mizan-back{font-size:12px;padding-inline:7px;gap:4px}
+}
