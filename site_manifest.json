@@ -3,14 +3,14 @@
   "author": "أ/ فاطمة هزازي",
   "repo_proposal": "Math-Platform",
   "independent_from_compass": true,
-  "catalog_entries": 296,
+  "catalog_entries": 297,
   "minecraft_worlds": 2,
   "nafis_resources": 13,
   "sections": {
     "files": 36,
     "presentations": 17,
     "teachers": 10,
-    "games": 124,
+    "games": 125,
     "quizzes": 34,
     "activities": 50,
     "stories": 25
@@ -39,6 +39,6 @@
   "has_student_records": false,
   "status": "update-ready",
   "new_items_added": 1,
-  "new_items_verification": "Mizan is bundled in practice/mizan. The games library, algebra filter and latest additions share a single resource, playable at #mizan with a link to the introductory video.",
-  "total_resources": 311
+  "new_items_verification": "Jabal al-Adad opens at #jabal in the latest additions and games / patterns, with a link to the teacher’s YouTube walkthrough on both the card and the game toolbar.",
+  "total_resources": 312
 }
